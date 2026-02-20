@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+    background: lightblue;
+    margin: 10px;
+}
+
+/* Celular */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box">Caixa 1</div>
+    <div class="box">Caixa 2</div>
+</div>
+
+</body>
+</html>
